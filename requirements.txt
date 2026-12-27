@@ -1,0 +1,2 @@
+# Optional: CSV analysis and unit tests use only Python's standard library.
+mysql-connector-python>=9.0,<10.0

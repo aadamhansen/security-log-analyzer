@@ -1,0 +1,31 @@
+[
+  {
+    "ip_address": "192.0.2.10",
+    "window_start": "2026-12-26T10:00:00+00:00",
+    "window_end": "2026-12-26T10:04:00+00:00",
+    "failure_count": 5,
+    "usernames": [
+      "admin",
+      "alice"
+    ]
+  },
+  {
+    "ip_address": "192.0.2.10",
+    "window_start": "2026-12-26T10:00:00+00:00",
+    "window_end": "2026-12-26T10:05:00+00:00",
+    "failure_count": 6,
+    "usernames": [
+      "admin",
+      "alice"
+    ]
+  },
+  {
+    "ip_address": "198.51.100.15",
+    "window_start": "2026-12-26T10:10:00+00:00",
+    "window_end": "2026-12-26T10:15:00+00:00",
+    "failure_count": 5,
+    "usernames": [
+      "service"
+    ]
+  }
+]
